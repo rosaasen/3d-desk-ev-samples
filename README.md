@@ -48,13 +48,8 @@ The STL files are already in print orientation.
 
 ## Full Packs
 
-- SKÅDIS & Gridfinity 3D Desk Pack — $14 — **Coming soon**
-- EV Charger Holders Pack — $9 — **Coming soon**
-
-<!-- Uncomment when published:
-- [SKÅDIS & Gridfinity 3D Desk Pack — $14](https://rosaasen.gumroad.com/l/vkatr)
-- [EV Charger Holders Pack — $9](https://rosaasen.gumroad.com/l/szimrm)
--->
+- [SKÅDIS & Gridfinity 3D Desk Pack (6 STL) — $14 (instant ZIP download via Stripe)](https://buy.stripe.com/9B67sKcbI1Up1hXelq77O04)
+- [EV Charger 3D Holders Pack (Zaptec Go, Easee, Type 2) — $9 (instant ZIP download via Stripe)](https://buy.stripe.com/28E3cucbI9mR8Kpdhm77O05)
 
 ## Recompile with OpenSCAD
 
