@@ -46,10 +46,15 @@ Filament figures are estimates from the model volume, not slicer output. Print t
 
 The STL files are already in print orientation.
 
-## Full Packs on Gumroad
+## Full Packs
 
+- SKÅDIS & Gridfinity 3D Desk Pack — $14 — **Coming soon**
+- EV Charger Holders Pack — $9 — **Coming soon**
+
+<!-- Uncomment when published:
 - [SKÅDIS & Gridfinity 3D Desk Pack — $14](https://rosaasen.gumroad.com/l/vkatr)
 - [EV Charger Holders Pack — $9](https://rosaasen.gumroad.com/l/szimrm)
+-->
 
 ## Recompile with OpenSCAD
 
